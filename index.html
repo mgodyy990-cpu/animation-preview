@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مشهد الحلم</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="مشهد تفاعلي متحرك"></canvas>
+
+  <main class="hud">
+    <p class="eyebrow">إبداع متحرك</p>
+    <h1>اتبع <span>الإلهام</span></h1>
+    <p class="subtitle">حرّك المؤشر حول المشهد وشاهد الضوء يتغيّر.</p>
+    <button id="burst" type="button">
+      <span>إضافة وميض</span>
+      <i aria-hidden="true"></i>
+    </button>
+  </main>
+
+  <div class="corner corner--top" aria-hidden="true"></div>
+  <div class="corner corner--bottom" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
